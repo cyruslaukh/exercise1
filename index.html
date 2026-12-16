@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Shooter | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="heading">
+      <div><p class="eyebrow">VIBE CODING HANDS-ON EXERCISE</p><h1>SPACE SHOOTER <span>02</span></h1></div>
+      <div class="status" aria-live="polite"><span class="status-dot" id="statusDot"></span><span id="statusText">READY</span></div>
+    </header>
+    <section class="game-card" aria-label="Space Shooter game">
+      <div class="hud">
+        <span class="mission">MISSION: DEFEND THE SECTOR</span>
+        <span class="stats"><span>HEALTH <strong id="health" aria-label="3 health points">♥ ♥ ♥</strong></span><span>SCORE <strong id="score">0000</strong></span></span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="1000" height="520" aria-label="Space shooter play area with kitten enemies"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel">
+            <p class="eyebrow">ARCADE MODE / ENHANCED</p>
+            <h2 id="overlayTitle">Ready, pilot?</h2>
+            <p id="overlayMessage">Move your ship, shoot the incoming kitten enemies, and protect your three hearts.</p>
+            <button type="button" id="startButton">START GAME <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="footer">
+        <div class="controls"><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> <small>MOVE</small></span><span><kbd>SPACE</kbd> <small>FIRE</small></span><span><kbd>P</kbd> <small>PAUSE</small></span><span><kbd>R</kbd> <small>RESTART</small></span></div>
+        <div class="actions"><button type="button" id="pauseButton" disabled>PAUSE</button><button type="button" id="restartButton">RESTART</button><button type="button" id="muteButton" aria-pressed="false">SOUND ON</button></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
